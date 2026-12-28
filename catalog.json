@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-28T22:07:46Z",
+  "items": [
+    {
+      "id": "obj_my7tvth00",
+      "kind": "obj",
+      "name": "V2724GB",
+      "vendor": "다산",
+      "category": "3D 모델 (.obj)",
+      "angle": "3d",
+      "tags": [
+        "360스튜디오",
+        "OBJ"
+      ],
+      "memo": "장비 360° 스튜디오에서 제작된 3D 모델",
+      "path": "models\/V2724GB_my7tvq7pil.obj",
+      "thumbPath": "images\/thumbs\/V2724GB_thumb_my7tvs8jp1.jpg",
+      "vertices": 24,
+      "faces": 6,
+      "hasTextures": true,
+      "source": "studio",
+      "sha": "d200dd0ee37fd10cbbd94645f002326832528966",
+      "size": 633361,
+      "addedAt": "2026-12-29 07:07",
+      "origName": "다산_V2724GB.obj"
+    }
+  ]
+}
