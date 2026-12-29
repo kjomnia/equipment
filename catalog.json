@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:33:09Z",
+  "updatedAt": "2026-12-29T06:44:06Z",
   "vendors": [
     "다산",
     "유비",
@@ -17,14 +17,14 @@
       "role": "주장비",
       "heightU": 1,
       "widthMm": 220,
-      "angle": "3d",
+      "angle": "",
       "tags": [
         "360스튜디오",
         "OBJ",
         "1U",
         "220mm"
       ],
-      "memo": "장비 360° 스튜디오에서 제작된 1U · 220mm 3D 모델",
+      "memo": "",
       "path": "models\/V2908GB_my8a5vc8po.obj",
       "thumbPath": "images\/thumbs\/V2908GB_thumb_my8a5x8zaa.jpg",
       "vertices": 24,
@@ -34,7 +34,8 @@
       "sha": "4f8f903020a12fe74b4553e4fa5830e1745e19c0",
       "size": 957779,
       "addedAt": "2026-12-29 14:43",
-      "origName": "다산_V2908GB.obj"
+      "origName": "다산_V2908GB.obj",
+      "depthMm": 170
     },
     {
       "id": "obj_my7vggnm0",
