@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:54:29Z",
+  "updatedAt": "2026-12-29T11:29:19Z",
   "vendors": [
     "다산",
     "유비",
@@ -8,6 +8,36 @@
     "기타"
   ],
   "items": [
+    {
+      "id": "obj_my8mimkt0",
+      "kind": "obj",
+      "name": "V2724GB",
+      "vendor": "다산",
+      "category": "3D 모델 (.obj)",
+      "role": "주장비",
+      "heightU": 1,
+      "widthMm": 442,
+      "depthMm": 226,
+      "angle": "3d",
+      "tags": [
+        "360스튜디오",
+        "OBJ",
+        "1U",
+        "442mm",
+        "D226mm"
+      ],
+      "memo": "장비 360° 스튜디오에서 제작된 1U · 442×226mm 3D 모델",
+      "path": "models\/V2724GB_my8mijz95z.obj",
+      "thumbPath": "images\/thumbs\/V2724GB_thumb_my8milmt61.jpg",
+      "vertices": 24,
+      "faces": 6,
+      "hasTextures": true,
+      "source": "studio",
+      "sha": "0dddafff03a8e86a69a1c6ab92d8d59bb5e9b9bd",
+      "size": 653887,
+      "addedAt": "2026-12-29 20:29",
+      "origName": "다산_V2724GB.obj"
+    },
     {
       "id": "obj_my8a5y3a0",
       "kind": "obj",
@@ -35,30 +65,6 @@
       "addedAt": "2026-12-29 14:43",
       "origName": "다산_V2908GB.obj",
       "depthMm": 170
-    },
-    {
-      "id": "obj_my7vggnm0",
-      "kind": "obj",
-      "name": "V2724GB",
-      "vendor": "다산",
-      "category": "3D 모델 (.obj)",
-      "role": "주장비",
-      "angle": "3d",
-      "tags": [
-        "360스튜디오",
-        "OBJ"
-      ],
-      "memo": "장비 360° 스튜디오에서 제작된 3D 모델",
-      "path": "models\/V2724GB_my7vgdo73d.obj",
-      "thumbPath": "images\/thumbs\/V2724GB_thumb_my7vgfo3mx.jpg",
-      "vertices": 24,
-      "faces": 6,
-      "hasTextures": true,
-      "source": "studio",
-      "sha": "570c4e8093ce9b4f98f82cf38632bbdaee05e2d3",
-      "size": 633380,
-      "addedAt": "2026-12-29 07:51",
-      "origName": "다산_V2724GB.obj"
     }
   ]
 }
