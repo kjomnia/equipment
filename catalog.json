@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T05:35:46Z",
+  "updatedAt": "2026-12-29T05:43:32Z",
   "items": [
     {
-      "id": "obj_my89vy4n0",
+      "id": "obj_my8a5y3a0",
       "kind": "obj",
       "name": "V2908GB",
       "vendor": "다산",
@@ -19,15 +19,15 @@
         "220mm"
       ],
       "memo": "장비 360° 스튜디오에서 제작된 1U · 220mm 3D 모델",
-      "path": "models\/V2908GB_my89vvjg4s.obj",
-      "thumbPath": "images\/thumbs\/V2908GB_thumb_my89vxa1zs.jpg",
+      "path": "models\/V2908GB_my8a5vc8po.obj",
+      "thumbPath": "images\/thumbs\/V2908GB_thumb_my8a5x8zaa.jpg",
       "vertices": 24,
       "faces": 6,
       "hasTextures": true,
       "source": "studio",
-      "sha": "36c5c613c87313d914d0110ba917bed1b797f314",
+      "sha": "4f8f903020a12fe74b4553e4fa5830e1745e19c0",
       "size": 957779,
-      "addedAt": "2026-12-29 14:35",
+      "addedAt": "2026-12-29 14:43",
       "origName": "다산_V2908GB.obj"
     },
     {
