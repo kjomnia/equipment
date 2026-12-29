@@ -1,6 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T05:43:32Z",
+  "updatedAt": "2026-12-29T06:32:22Z",
+  "vendors": [
+    "다산",
+    "유비",
+    "코위버",
+    "기타"
+  ],
   "items": [
     {
       "id": "obj_my8a5y3a0",
