@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T04:25:16Z",
+  "updatedAt": "2026-12-31T04:58:38Z",
   "vendors": [
     "다산",
     "유비",
@@ -8,6 +8,33 @@
     "기타"
   ],
   "items": [
+    {
+      "id": "obj_myb3fw550",
+      "kind": "obj",
+      "name": "E5724RL_PSU",
+      "vendor": "유비",
+      "category": "3D 모델 (.obj)",
+      "role": "부장비",
+      "heightU": 1,
+      "widthMm": 88,
+      "depthMm": 195,
+      "angle": "3d",
+      "tags": [
+        "360스튜디오",
+        "OBJ"
+      ],
+      "memo": "",
+      "path": "models\/E5724RL_PSU_myb3ftsovv.obj",
+      "thumbPath": "images\/thumbs\/E5724RL_PSU_thumb_myb3fv8zbk.jpg",
+      "vertices": 24,
+      "faces": 6,
+      "hasTextures": true,
+      "source": "studio",
+      "sha": "a73e48ac8b1abae9318bccbabb66772b80a9f623",
+      "size": 210846,
+      "addedAt": "2026-12-31 13:58",
+      "origName": "유비_E5724RL_PSU.obj"
+    },
     {
       "id": "obj_myb28zyy0",
       "kind": "obj",
