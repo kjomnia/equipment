@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:12:19Z",
+  "updatedAt": "2026-12-31T04:25:16Z",
   "vendors": [
     "다산",
     "유비",
@@ -8,6 +8,36 @@
     "기타"
   ],
   "items": [
+    {
+      "id": "obj_myb28zyy0",
+      "kind": "obj",
+      "name": "E5724RL",
+      "vendor": "유비",
+      "category": "3D 모델 (.obj)",
+      "role": "주장비",
+      "heightU": 1,
+      "widthMm": 442,
+      "depthMm": 210,
+      "angle": "3d",
+      "tags": [
+        "360스튜디오",
+        "OBJ",
+        "1U",
+        "442mm",
+        "D210mm"
+      ],
+      "memo": "장비 360° 스튜디오에서 제작된 1U · 442×210mm 3D 모델",
+      "path": "models\/E5724RL_myb28wvu8u.obj",
+      "thumbPath": "images\/thumbs\/E5724RL_thumb_myb28yxrko.jpg",
+      "vertices": 24,
+      "faces": 6,
+      "hasTextures": true,
+      "source": "studio",
+      "sha": "5410707539a322f3e9a3996fa79835f7fb01186c",
+      "size": 925367,
+      "addedAt": "2026-12-31 13:25",
+      "origName": "유비_E5724RL.obj"
+    },
     {
       "id": "obj_my8mimkt0",
       "kind": "obj",
