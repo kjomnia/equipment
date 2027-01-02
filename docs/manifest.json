@@ -1,0 +1,94 @@
+{
+  "version": "1.1.9",
+  "updatedAt": "2027-01-02",
+  "manuals": [
+    {
+      "id": "unified",
+      "order": 0,
+      "badge": "통합",
+      "title": "U-Ops 통합 사용설명서",
+      "desc": "설치 · 업데이트 · 기본 화면 · 전체 설정 · 위젯 및 공유 연동",
+      "file": "docs/사용설명서_통합_배포용_및_관리자용.md",
+      "featureId": "",
+      "color": "#e6007e",
+      "adminOnly": false
+    },
+    {
+      "id": "night",
+      "order": 1,
+      "badge": "01",
+      "title": "야간 출동 기록",
+      "desc": "출동·도착·복구·복귀 시각 기록, 달력·주간 통계, CSV/JSON 내보내기",
+      "file": "docs/사용설명서_01_야간출동기록.md",
+      "featureId": "night",
+      "color": "#e6007e",
+      "adminOnly": false
+    },
+    {
+      "id": "cfg",
+      "order": 2,
+      "badge": "02",
+      "title": "Config 생성기",
+      "desc": "다산·유비 OLT 표준 Config 생성, 검증, CLI/TFTP/FTP 명령 복사",
+      "file": "docs/사용설명서_02_Config생성기.md",
+      "featureId": "cfg",
+      "color": "#7c3aed",
+      "adminOnly": false
+    },
+    {
+      "id": "ping",
+      "order": 3,
+      "badge": "03",
+      "title": "IP 핑 테스트",
+      "desc": "단건·그룹 일괄 Ping, 문자 IP 자동 추출, IP 서브넷 계산기",
+      "file": "docs/사용설명서_03_IP핑테스트.md",
+      "featureId": "ping",
+      "color": "#0d9488",
+      "adminOnly": false
+    },
+    {
+      "id": "scan",
+      "order": 4,
+      "badge": "04",
+      "title": "바코드 스캔",
+      "desc": "카메라·사진 바코드/QR 연속 스캔, NTOSS·UCUBE 저장 및 메일 전송",
+      "file": "docs/사용설명서_04_바코드스캔.md",
+      "featureId": "scan",
+      "color": "#e11d48",
+      "adminOnly": false
+    },
+    {
+      "id": "sq",
+      "order": 5,
+      "badge": "05",
+      "title": "전원 케이블 SQ",
+      "desc": "케이블 외경(mm) SQ 추정, KS 표준 규격표 및 허용전류·전력 조회",
+      "file": "docs/사용설명서_05_전원케이블SQ.md",
+      "featureId": "sq",
+      "color": "#d97706",
+      "adminOnly": false
+    },
+    {
+      "id": "equip",
+      "order": 6,
+      "badge": "06",
+      "title": "장비 이미지",
+      "desc": "장비 사진·3D 모델(.glb) 검색, 제조사별 보기 및 3D 입체 회전 뷰어",
+      "file": "docs/사용설명서_06_장비이미지.md",
+      "featureId": "equip",
+      "color": "#0284c7",
+      "adminOnly": false
+    },
+    {
+      "id": "studio360",
+      "order": 7,
+      "badge": "07",
+      "title": "장비 360° 스튜디오",
+      "desc": "5면 원근 보정, 0.5U 치수 설정, WebGL 3D 미리보기 및 GitHub 업로드",
+      "file": "docs/사용설명서_07_장비360스튜디오.md",
+      "featureId": "studio360",
+      "color": "#0f766e",
+      "adminOnly": true
+    }
+  ]
+}
