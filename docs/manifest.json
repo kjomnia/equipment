@@ -8,7 +8,8 @@
       "badge": "통합",
       "title": "U-Ops 통합 사용설명서",
       "desc": "설치 · 업데이트 · 기본 화면 · 전체 설정 · 위젯 및 공유 연동",
-      "file": "docs/사용설명서_통합_배포용_및_관리자용.md",
+      "file": "docs/사용설명서_통합.md",
+      "adminFile": "docs/사용설명서_통합_배포용_및_관리자용.md",
       "featureId": "",
       "color": "#e6007e",
       "adminOnly": false
